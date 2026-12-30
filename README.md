@@ -4,7 +4,7 @@
 ## Project Overview
 This project analyzes Indonesian user reviews of the Canva application collected from Google Play Store. It applies Natural Language Processing (NLP) and machine learning techniques to identify sentiment patterns and classify reviews into positive, negative, and neutral categories.
 
-The project also compares traditional machine learning algorithms with a deep learning approach to evaluate their classification performance.
+The project also an experimental sentiment classification project using lexicon-based labeling, traditional machine learning, and deep learning approaches.
 
 ## Objectives
 - Explore user sentiment distribution and frequently mentioned words in reviews.
